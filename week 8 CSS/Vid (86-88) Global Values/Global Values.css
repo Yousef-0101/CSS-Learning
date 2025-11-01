@@ -1,0 +1,42 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+div {
+    background-color: #dddddd;
+    padding: 30px;
+    margin: 50px 30px;
+    position: relative;
+}
+
+.arrow::before {
+    content: "";
+    position: absolute;
+    border: 20px solid #dddddd;
+}
+
+.top::before {
+    bottom: 100%;
+    left: calc(50% - 20px);
+    border-color: transparent transparent #dddddd transparent;
+}
+
+.right::before {
+    top: calc(50% - 20px);
+    left: 100%;
+    border-color: transparent transparent transparent #dddddd;
+}
+
+.bottom::before {
+    top: 100%;
+    right: calc(50% - 20px);
+    border-color: #dddddd transparent transparent transparent;
+}
+
+.left::before {
+    top: calc(50% - 20px);
+    right: 100%;
+    border-color: transparent #dddddd transparent transparent;
+}
